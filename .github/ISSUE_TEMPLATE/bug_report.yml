@@ -1,0 +1,77 @@
+name: 问题反馈
+description: 桌宠打不开、动作不对或显示异常？把当时的情况告诉我。
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        感谢帮忙测试！标题可以写成「开启畅饮后，松开左键杯子没有放下」。一次反馈一个问题就好。
+
+        **反馈会公开显示。** 请遮住截图里的用户名、聊天内容、文件路径和按键提示，不用上传程序或整个日志文件。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 哪里出了问题？
+      options:
+        - 下载、解压或启动
+        - 鼠标追踪或点击
+        - 键盘追踪或打字
+        - 模型、表情或动作
+        - 位置、大小或鼠标穿透
+        - 菜单、托盘或设置
+        - 卡顿、资源占用或闪退
+        - 其他 / 不确定
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 桌宠版本
+      description: 可以填 Releases 里的版本号或下载包文件名。找不到就填「不清楚」。
+      placeholder: 版本号或压缩包名称
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: 使用的系统
+      options:
+        - Windows 11
+        - Windows 10
+        - 其他 / 不确定
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 当时做了哪些操作？
+      description: 尽量写出所选状态、表情和操作顺序。偶尔发生的问题，写下出问题前的最后一步也可以。
+      placeholder: |-
+        1. 切到「鼠标追踪」，打开「畅饮」。
+        2. 在桌面空白处按住鼠标左键。
+        3. 松开左键。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 实际发生了什么？你希望看到什么？
+      description: 如果有报错，可以贴出提示文字。
+      placeholder: 实际看到她一直举着杯子。我原本以为松开左键后，她会把杯子放下。
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: 出现频率
+      options:
+        - 每次都会
+        - 偶尔出现
+        - 只遇到过一次
+        - 不确定
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息或截图
+      description: 如果是位置或大小异常，可以补充屏幕缩放比例和显示器数量。如果是卡顿，可以说说持续多久、是否开启了省电模式。
+      placeholder: 可以把遮好隐私的截图拖到这里，也可以留空。
