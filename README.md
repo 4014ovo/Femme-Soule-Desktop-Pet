@@ -4,7 +4,7 @@
 
 这是《酒鬼女神的酒诡》的同人作品，适用于 Windows 10 / 11（64 位）。
 
-> **Windows 桌宠下载**　[梵·醺儿桌宠.zip](https://github.com/4014ovo/Femme-Soule-Desktop-Pet/releases/download/v1.0.0/Femme-Soule-Desktop-Pet.zip) · [梵·醺儿桌宠_卡顿自查.zip](https://github.com/4014ovo/Femme-Soule-Desktop-Pet/releases/download/v1.0.0/Femme-Soule-Desktop-Pet_Diagnostics.zip)
+> **Windows 桌宠下载**　[梵·醺儿桌宠.zip](https://github.com/4014ovo/Femme-Soule-Desktop-Pet/releases/download/v1.0.1/Femme-Soule-Desktop-Pet.zip) · [梵·醺儿桌宠_卡顿自查.zip](https://github.com/4014ovo/Femme-Soule-Desktop-Pet/releases/download/v1.0.1/Femme-Soule-Desktop-Pet_Diagnostics.zip)
 >
 > 个人免费使用，公开展示请注明原作及作者。欢迎分享原发布链接，**严禁二转、倒卖及用于 AI 训练**。详见[使用协议摘要](#使用协议摘要)。
 
